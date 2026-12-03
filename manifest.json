@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "已有页面优先",
+  "version": "2.0.0",
+  "description": "新链接优先复用已有标签页。支持网站参数规则、路径对应、匹配预览与本机诊断。",
+  "permissions": ["tabs", "storage"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "action": { "default_title": "设置页面匹配规则" },
+  "options_ui": { "page": "options.html", "open_in_tab": true }
+}
